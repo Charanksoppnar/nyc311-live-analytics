@@ -12,5 +12,5 @@
 | 8 | Add resolution_days = closed_date - created_date (valid rows only) | Core KPI |
 | 9 | Add is_closed, is_within_7_days, created_hour, created_dow, created_month | Dashboard and ML features |
 | 10 | Rows with missing coordinates are kept, has_coordinates = false | Not needed for most KPIs |
-| 11 | **Status is the source of truth for closure.** `is_closed = (status == 'Closed')`. A closed_date on a non-Closed request (1,512 rows, 2.7%, almost all DOB, DEP and DOT, median 0 days after creation) is treated as a first-action or response date, not a closure. Flag `status_conflict = true`, exclude from resolution-time and SLA KPIs, keep in volume KPIs. | Pattern concentrated in 3 agencies with near-zero gap, so closed_date is not a real closure date for these rows. |
+| 11 | **Evidence:** DEP's resolution text for these rows says the complaint was inspected and "further investigation is required", so closed_date marks an inspection or first response, not a resolution. |
 **Dashboard caveat:** DOB, DEP and DOT resolution times are based only on requests with status Closed.
