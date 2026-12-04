@@ -10,7 +10,7 @@ End-to-end data analytics project on **live, real** NYC 311 Service Request data
 - [x] Step 3: Live data ingestion
 - [x] Step 4: Data profiling
 - [x] Step 5: PySpark cleaning
-- [ ] Step 6: PostgreSQL load
+- [x] Step 6: PostgreSQL load
 - [ ] Step 7: SQL analysis
 - [ ] Step 8: Excel report
 - [ ] Step 9: Power BI dashboard
